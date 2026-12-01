@@ -19,6 +19,8 @@ public class Collection0112 {
 
         int index = Collections.binarySearch(al, 50);
         System.out.println("index: " + index);
+        int index2 = Collections.binarySearch(al, 90);
+        System.out.println("index: " + index2);
         System.out.println("suffle");
         Collections.shuffle(al);
         System.out.println(al);
