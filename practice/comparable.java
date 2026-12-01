@@ -30,6 +30,8 @@ public class comparable implements Comparable<comparable> {
         al.add(s2);
         al.add(s3);
 
+        
+
         System.out.println(al);
 
         Collections.sort(al);
@@ -47,8 +49,12 @@ public class comparable implements Comparable<comparable> {
     //         return 0;
     //     }
     // }
+    // @Override
+    // public int compareTo(comparable o) {
+    //     return this.roll - o.roll;
+    // }
     @Override
     public int compareTo(comparable o) {
-        return this.roll - o.roll;
+        return o.roll - this.roll;
     }
 }
